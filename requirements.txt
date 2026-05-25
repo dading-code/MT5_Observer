@@ -1,0 +1,8 @@
+PyQt5
+MetaTrader5
+pandas
+numpy
+websockets
+requests
+feedparser
+httpx

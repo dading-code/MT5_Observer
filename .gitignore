@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data
+data/
+*.csv
+*.json
+!src/config/*.json
+
+# Models
+models/
+*.pkl
+*.h5
+*.pt
+*.joblib
+
+# Environment variables
+.env
+!.env.example
+
+# Test results
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+
+# Build & Pack
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.dmg
+*.exe
+*.msi
+*.deb
+*.rpm
+
+# PyInstaller
+*.spec
+dist/
+build/
+output/
+
+# Electron
+electron-builder.json
+release/
+out/
+
+# Installer
+installer/output/
+installer/build/
